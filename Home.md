@@ -1,5 +1,9 @@
 # HOW TO SETUP
 
+## WARNING
+FUNS is under development and any data structure may change without notice, that is, the next versions of FUNS
+may not compatible with the previous versions. Use for testing purpose only.
+
 ## Prerequisites
 'openssl' and 'curl' command should be installed in the linux system.
 fuse library (libfuse-dev) is also required.
