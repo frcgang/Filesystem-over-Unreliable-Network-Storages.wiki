@@ -36,10 +36,10 @@ Writing to the file 'dev' sends some commands to the file system.
 
 ex) `echo 'sync somefile.txt' > dev`
 
-commands		description  
-`sync {file}		` imediately uploads <file> to the storage servers  
-`clear {file}		` remove local cache files of <file>  
-`bsize {blocksize}	` set the chuck block size  
+commands    
+`sync {file}		` imediately uploads {file} to the storage servers  
+`clear {file}		` removes local cache files of {file}  
+`bsize {blocksize}	` sets the chuck block size  
 
 ## Etc
 `fusermount -u {mounting point}` will upload the modifiled files to the storage servers and unmount the filesystem.
